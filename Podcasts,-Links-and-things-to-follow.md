@@ -20,3 +20,6 @@ This is a list of pages to read, people to follow on Twitter and various podcast
 * Joel Langill - https://twitter.com/SCADAhacker – One of the “godfathers” of ICS/OT cybersecurity; not as active as he used to be but his website as some great materials and links to stay up to date
 * Ralph Langner  - https://twitter.com/langnergroup – Another “godfather” of ICS/OT for his analysis and TED talk on Stuxnet; which is probably the most advanced malware the world has ever seen (personal opinion)
 * Nick Carr - https://twitter.com/ItsReallyNick – My favorite FireEye analyst, super technical and knowlegable
+* JW Goerlich - https://twitter.com/jwgoerlich - 
+Advisory CISO with 
+@Duosec) Unflinchingly optimistic greybeard in a cyber dystopia. Strategist. Futurist. Chaotic good. Views expressed are my own.
