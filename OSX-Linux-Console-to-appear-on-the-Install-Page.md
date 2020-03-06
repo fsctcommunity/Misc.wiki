@@ -13,7 +13,7 @@ Make a backup copy of ManagementSetup.htm
 Edit ManagementSetup.htm
 Scroll down to the bottom of the htm file, below the windows platform entry add two more entires
  
-> <!-OSX Platform Row -->
+``<!-OSX Platform Row -->
    <tr>
     <td class="platformImageTD">
      <img src="InstData/images/macosx.gif" alt="Macintosh">
@@ -38,6 +38,6 @@ Scroll down to the bottom of the htm file, below the windows platform entry add 
    <a class="downloadLink" href="InstData/linux/Install_Management.run">Download (170.0M)</a>
     </td>
  </tr>
- 
+
 Save and Exit
 run fstool www restart
