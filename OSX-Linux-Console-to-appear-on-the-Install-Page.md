@@ -45,3 +45,6 @@ linux
 </code>
 - Save and Exit
 - run fstool www restart
+
+## Note:
+This is not needed in version 8.2 as the SecureConnector Agent is available from the https://1.2.3.4/sc page
